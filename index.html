@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lenard Oduor - Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#experience">Personal Experience</a>
+        <a href="#contact">Contacts</a>
+        <a href="#hobbies">Hobbies</a>
+    </nav>
+<div class="moving-name">
+    <marquee direction="right" scrollamount="5">
+        LENARD ODUOR
+    </marquee>
+</div>
+    <!-- HOME -->
+    <section id="home" class="home">
+
+        <h1>Welcome to My Personal Website</h1>
+
+        <img src="myphoto.jpg" alt="Lenard Oduor">
+
+        <hr>
+
+        <h2>About Me</h2>
+
+        <p><strong>Name:</strong> Lenard Oduor</p>
+
+        <p><strong>Course:</strong> Bachelor of Information Technology</p>
+
+        <p><strong>background:</strong>I am a university student with an interest in technology,programming and software engineering.I am committed to developing my knowledge and skills through education                 
+        </p>
+        <p><strong>My future plan:</strong>
+            My goal is to develop my technical skills and build a
+            successful career in Information Technology and able to solve real-world problems through technology
+        </p>
+
+    </section>
+
+    <!-- PERSONAL EXPERIENCE -->
+    <section id="experience">
+
+        <h2>Personal Experience</h2>
+
+        <table>
+
+            <tr>
+                <th>Date</th>
+                <th>Institutions Attended</th>
+                <th>Awards Given</th>
+            </tr>
+<tr>
+    <td>2010 - 2020</td>
+    <td> Mumias central primary</td>
+    <td>KCPE certificate</td>
+</tr>
+            <tr>
+                <td>2022 - 2025</td>
+                <td>St perters boys mumias</td>
+                <td>KCSE Certificate</td>
+            </tr>
+
+            <tr>
+                <td>2025 - Present</td>
+                <td>Kisii university</td>
+                <td>Bachelor of Information Technology</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <!-- CONTACTS -->
+    <section id="contact">
+
+        <h2>Contacts</h2>
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form id="contactForm"
+action="https://formsubmit.co/lenardoduor65@gmail.com"
+method="POST">
+
+    <label>Enter your name:</label>
+    <input type="text" id="name" name="name"
+    placeholder="Enter your name" required>
+
+    <label>Email address:</label>
+    <input type="email" id="email" name="email"
+    placeholder="Enter your email" required>
+
+    <label>Message subject:</label>
+    <input type="text" id="subject" name="subject"
+    placeholder="Enter message subject" required>
+
+    <label>Enter your message:</label>
+    <textarea id="message" name="message"
+    rows="6" placeholder="Write your message here"
+    required></textarea>
+
+    <input type="hidden" name="_cc" id="ccEmail">
+
+    <label class="copy-option">
+        <input type="checkbox" id="copyEmail">
+        Email a copy of this message to your own address.
+    </label>
+
+    <button type="submit">Send</button>
+
+</form>
+    <hr>
+
+    <p><strong>Phone:</strong> 0706596980</p>
+    <p><strong>Email:</strong> lenardoduor65@gmail.com</p>
+    <p><strong>Country:</strong> Kenya</p>
+
+</section>
+
+    <!-- HOBBIES -->
+   <section id="hobbies">
+
+    <h2>My Hobbies</h2>
+
+    <h3>Ordered List</h3>
+
+    <ol type="I">
+        <li>Reading books</li>
+        <li>Learning new technology</li>
+        <li>Travelling</li>
+    </ol>
+
+    <h3>Unordered List</h3>
+
+    <ul>
+        <li>Listening to music</li>
+        <li>Playing football</li>
+        <li>Web programming</li>
+    </ul>
+
+</section>
+
+    <!-- FOOTER -->
+  <footer>
+
+    <nav class="bottom-menu">
+        <a href="#home">Home</a>
+        <a href="#experience">Personal Experience</a>
+        <a href="#contact">Contacts</a>
+        <a href="#hobbies">Hobbies</a>
+    </nav>
+
+    <p>&copy; 2026 Lenard Oduor. All Rights Reserved.</p>
+
+</footer>
+<script>
+
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+
+    let name = document.getElementById("name").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let subject = document.getElementById("subject").value.trim();
+    let message = document.getElementById("message").value.trim();
+
+    let copyEmail = document.getElementById("copyEmail").checked;
+
+    let ccEmail = document.getElementById("ccEmail");
+
+    if (name === "" || email === "" || subject === "" || message === "") {
+
+        alert("Please fill in all the required fields.");
+
+        event.preventDefault();
+        return;
+    }
+
+    if (copyEmail) {
+        ccEmail.value = email;
+    } else {
+        ccEmail.value = "";
+    }
+
+    alert("Your message is being submitted. Thank you!");
+
+});
+
+</script>
+</body>
+</html>
